@@ -1,7 +1,7 @@
 * {
     background-color: white;
     color: black;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     justify-content: center;
 }
 
@@ -20,6 +20,7 @@
     grid-template-columns: 400px 400px;
     place-items: center;
     row-gap: 20px;
+    column-gap: 15px;
 }
 
 .spanningItem {
@@ -27,7 +28,7 @@
 }
 
 .reviewer {
-    font-size: large;
+    font-size: 2rem;
     font-weight: 700;
     margin-bottom: 5px;
 }
@@ -44,6 +45,7 @@
 
 .stars {
     margin-bottom: 5px;
+    font-size: 1.5rem;
     font-weight: 700;
 }
 
@@ -56,3 +58,23 @@
     margin-bottom: 10px;
 }
 
+.quoteBody {
+    color: white;
+    background-color: black;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+
+.quoteBody * {
+    background-color: black;
+    color: white;
+}
+
+.quoteTriangle {
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 15px solid black;
+    margin-left: 25px;
+}
